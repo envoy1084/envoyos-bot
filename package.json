@@ -1,34 +1,16 @@
 {
-  "name": "@repo/package-template",
+  "name": "@envoyos/bot",
   "version": "0.0.1",
   "description": "",
   "keywords": [],
-  "license": "ISC",
-  "author": "",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js"
-    }
-  },
-  "main": "./dist/index.js",
-  "module": "./dist/index.mjs",
-  "types": "./dist/index.d.ts",
-  "files": ["dist/**"],
+  "license": "MIT",
+  "author": "Vedant Chainani <vedant@envoy1084.xyz>",
   "scripts": {
-    "build": "tsup",
-    "dev": "vitest",
-    "test": "vitest run",
     "format": "pnpm biome format",
     "format:write": "pnpm biome format --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "1.9.4",
-    "@types/node": "^22",
-    "klarity": "^0.0.2",
-    "tsup": "^8.3.5",
-    "typescript": "^5.7.3",
-    "vitest": "^3.0.4"
+    "@biomejs/biome": "2.3.8",
+    "typescript": "^5.7.3"
   }
 }
