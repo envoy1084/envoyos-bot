@@ -1,17 +1,24 @@
 {
   "compilerOptions": {
-    "esModuleInterop": true,
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "checkJs": false,
     "forceConsistentCasingInFileNames": true,
-    "module": "ES2022",
-    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "lib": ["es2024"],
+    "module": "es2022",
+    "moduleResolution": "Bundler",
     "noEmit": true,
-    "outDir": "dist",
     "paths": {
       "@/*": ["./src/*"]
     },
+    "resolveJsonModule": true,
     "skipLibCheck": true,
     "strict": true,
-    "target": "ES2022"
+    "target": "es2024",
+    "types": ["./worker-configuration.d.ts"]
   },
-  "include": ["**/*.ts", "**/*.d.ts"]
+  "exclude": ["test"],
+  "include": ["./worker-configuration.d.ts", "src/**/*.ts"]
 }

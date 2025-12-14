@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "compatibility_date": "2025-12-13",
+  "main": "src/index.ts",
+  "name": "envoyos-bot",
+  "observability": {
+    "enabled": true
+  }
+}

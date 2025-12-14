@@ -39,6 +39,9 @@
       "enabled": true
     }
   },
+  "files": {
+    "includes": ["**", "!worker-configuration.d.ts"]
+  },
   "formatter": {
     "attributePosition": "auto",
     "bracketSpacing": true,
@@ -186,7 +189,8 @@
         "**/*.config.ts",
         "**/*.config.js",
         "**/*.config.mjs",
-        "**/*.config.cjs"
+        "**/*.config.cjs",
+        "src/index.ts"
       ],
       "linter": {
         "rules": {
